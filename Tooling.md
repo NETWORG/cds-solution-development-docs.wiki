@@ -16,7 +16,7 @@
     - [PowerApps BuildTools](#PowerApps-BuildTools)
     - [XRMToolBox](#XRMToolBox)
 - [Custom PowerShell Scripts](#Custom-PowerShell-Scripts)
-- [Other CI/CD Tooling](#Other-CI/CD-Tooling)
+- [Other CI/CD Tooling](#Other-CI%2FCD-Tooling)
 
 # Introduction
 This page will describe what tooling **you can use** for **different tasks**. You should know the basics of all of these at least.
