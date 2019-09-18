@@ -7,7 +7,7 @@
 - [Other](#Other)
 
 # Models
-Model is the **first** and **the most important piece** of the whole building - model is **foundation** of that building. That's why it's in the bottom of that building picture.
+Model is the **first** and **the most important piece** of the whole building - model is **foundation** of that building. That's why it's in the bottom of that building picture.  
 You define all the **entities and fields** in this solution and other solution components that are somehow connected to ability to store data in CDS.
 
 Components that we include in model solutions:
@@ -46,6 +46,6 @@ The reason for creating these three layers is to **leverage [solution layering](
 Bridges are there if you need to **connect** two (or more) buildings **together**. You **don't want to reference** the buildings between themselves because that would **require all buildings to be deployed**. That's why we have these components in different solution and we call this solution bridge.
 
 # Other
-Not every component can be **easily** put into one of these...
-I can imagine situation where you want to include ribbon diff into the feature solution for example.
+Not every component can be **easily** put into one of these...  
+I can imagine situation where you want to include ribbon diff into the feature solution for example.  
 We will get into situations, where **it's not easy to decide**. Be sure to bring someone **senior** to the discussion. 
