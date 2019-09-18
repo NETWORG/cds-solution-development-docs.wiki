@@ -6,3 +6,5 @@
   - [Packages](https://github.com/NETWORG/cds-solution-development-docs/wiki/Packages)
   - [Solutions](https://github.com/NETWORG/cds-solution-development-docs/wiki/Solutions)
   - [Solution Components](https://github.com/NETWORG/cds-solution-development-docs/wiki/Solution-Components)
+- [Buildings](https://github.com/NETWORG/cds-solution-development-docs/wiki/Buildings)
+    - [Architecture](https://github.com/NETWORG/cds-solution-development-docs/wiki/Architecture)
